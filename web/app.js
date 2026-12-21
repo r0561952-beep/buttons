@@ -51,12 +51,12 @@
   function srcFor(id) {
     // The single-file build embeds every sound as base64 in window.SOUND_DATA.
     const data = window.SOUND_DATA && window.SOUND_DATA[id];
-    if (!data) return "sounds/" + id + ".mp3";
+    if (!data) return "sounds/" + id + ".ogg";
     if (!blobUrls.has(id)) {
       const bin = atob(data);
       const bytes = new Uint8Array(bin.length);
       for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-      blobUrls.set(id, URL.createObjectURL(new Blob([bytes], { type: "audio/mpeg" })));
+      blobUrls.set(id, URL.createObjectURL(new Blob([bytes], { type: "audio/ogg" })));
     }
     return blobUrls.get(id);
   }
@@ -285,6 +285,12 @@
   // ---- wiring --------------------------------------------------------------
   function init() {
     els.count.textContent = SOUNDS.length + " звуков";
+    // Sounds are Opus: every Android/desktop browser plays it; very old Safari does not.
+    if (!new Audio().canPlayType('audio/ogg; codecs="opus"')) {
+      document.body.insertAdjacentHTML("afterbegin",
+        '<p class="warn">Этот браузер не умеет играть звуки (формат Opus). ' +
+        "Открой файл в Chrome, Edge, Firefox или Яндекс Браузере.</p>");
+    }
     els.volume.value = state.volume;
     els.overlap.checked = state.overlap;
     if (![...els.autoDelay.options].some((o) => o.value === state.autoDelay)) state.autoDelay = "3000";

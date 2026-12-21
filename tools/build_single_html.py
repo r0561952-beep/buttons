@@ -22,7 +22,7 @@ def main():
     app = (WEB / "app.js").read_text("utf-8")
 
     sounds = json.loads(manifest.split("=", 1)[1].rstrip().rstrip(";"))
-    data = {s["id"]: base64.b64encode((WEB / "sounds" / f"{s['id']}.mp3").read_bytes()).decode()
+    data = {s["id"]: base64.b64encode((WEB / "sounds" / f"{s['id']}.ogg").read_bytes()).decode()
             for s in sounds}
     data_js = "window.SOUND_DATA = " + json.dumps(data, separators=(",", ":")) + ";"
 

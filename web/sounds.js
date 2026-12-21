@@ -4,193 +4,193 @@ window.SOUNDS = [
   "id": "vizg-svini",
   "title": "Визг свиньи",
   "cat": "pig",
-  "dur": 2.32
+  "dur": 2.28
  },
  {
   "id": "gromkii-vizg-svini",
   "title": "Громкий визг свиньи",
   "cat": "pig",
-  "dur": 9.98
+  "dur": 10.01
  },
  {
   "id": "svinia-pishchit",
   "title": "Свинья пищит",
   "cat": "pig",
-  "dur": 2.14
+  "dur": 2.12
  },
  {
   "id": "pig-screaming",
   "title": "Свинья орёт",
   "cat": "pig",
-  "dur": 9.93
+  "dur": 10.01
  },
  {
   "id": "pig-squeal-multipleh",
   "title": "Визг стада свиней",
   "cat": "pig",
-  "dur": 6.74
+  "dur": 6.71
  },
  {
   "id": "pig-noooooooooo",
   "title": "Свинья: НЕЕЕЕТ!",
   "cat": "pig",
-  "dur": 5.09
+  "dur": 5.11
  },
  {
   "id": "angry-birds-pigs-out-pig-scream",
   "title": "Свинья из Angry Birds",
   "cat": "pig",
-  "dur": 0.89
+  "dur": 0.87
  },
  {
   "id": "vizg-svini-i-strannye-khlopki",
   "title": "Визг свиньи и странные хлопки",
   "cat": "pig",
-  "dur": 9.98
+  "dur": 10.01
  },
  {
   "id": "khriu",
   "title": "Хрю",
   "cat": "pig",
-  "dur": 0.44
+  "dur": 0.42
  },
  {
   "id": "sigma-svinka",
   "title": "Сигма свинка",
   "cat": "pig",
-  "dur": 13.27
+  "dur": 13.31
  },
  {
   "id": "ia-svinka-peppa",
   "title": "Я свинка Пеппа",
   "cat": "pig",
-  "dur": 16.38
+  "dur": 16.41
  },
  {
   "id": "peppa-pig-boosted",
   "title": "Пеппа BOOSTED",
   "cat": "pig",
-  "dur": 15.15
+  "dur": 15.21
  },
  {
   "id": "morskaia-svinka-govorit",
   "title": "Морская свинка говорит",
   "cat": "pig",
-  "dur": 3.16
+  "dur": 3.21
  },
  {
   "id": "screaming-goat",
   "title": "Орущий козёл",
   "cat": "pig",
-  "dur": 1.88
+  "dur": 1.86
  },
  {
   "id": "sheep-scream",
   "title": "Орущая овца",
   "cat": "pig",
-  "dur": 1.78
+  "dur": 1.73
  },
  {
   "id": "chicken-on-tree-screaming",
   "title": "Курица орёт на дереве",
   "cat": "pig",
-  "dur": 5.77
+  "dur": 5.81
  },
  {
   "id": "huh-cat-meme",
   "title": "Кот: HUH?",
   "cat": "pig",
-  "dur": 0.34
+  "dur": 0.31
  },
  {
   "id": "cat-laugh-meme-1",
   "title": "Кот смеётся",
   "cat": "pig",
-  "dur": 3.66
+  "dur": 3.71
  },
  {
   "id": "meow-3",
   "title": "Meow :3",
   "cat": "pig",
-  "dur": 0.26
+  "dur": 0.22
  },
  {
   "id": "sad-hamster-violin-meme",
   "title": "Хомяк и грустная скрипка",
   "cat": "pig",
-  "dur": 18.65
+  "dur": 18.71
  },
  {
   "id": "what-the-dog-doing-pzhjiku",
   "title": "What the dog doing?",
   "cat": "pig",
-  "dur": 1.38
+  "dur": 1.35
  },
  {
   "id": "patrik-kapustochka",
   "title": "Патрик, капусточка",
   "cat": "ru",
-  "dur": 25.05
+  "dur": 25.01
  },
  {
   "id": "ne-skazhu",
   "title": "Не скажу",
   "cat": "ru",
-  "dur": 1.75
+  "dur": 1.72
  },
  {
   "id": "kto-pchelok-uvazhaet",
   "title": "Кто пчёлок уважает",
   "cat": "ru",
-  "dur": 18.99
+  "dur": 19.01
  },
  {
   "id": "vy-pozvonili-tsariu-batiushke",
   "title": "Вы позвонили царю-батюшке",
   "cat": "ru",
-  "dur": 25.05
+  "dur": 25.01
  },
  {
   "id": "zima-ne-leto-arbuz-ne-kotleta",
   "title": "Зима не лето, арбуз не котлета",
   "cat": "ru",
-  "dur": 10.42
+  "dur": 10.41
  },
  {
   "id": "ia-kopaiu",
   "title": "Я копаю",
   "cat": "ru",
-  "dur": 23.35
+  "dur": 23.41
  },
  {
   "id": "aida",
   "title": "АЙДА",
   "cat": "ru",
-  "dur": 0.78
+  "dur": 0.76
  },
  {
   "id": "goida-hrz6vdr",
   "title": "ГОЙДА!!!",
   "cat": "ru",
-  "dur": 1.52
+  "dur": 1.5
  },
  {
   "id": "slovo-patsana",
   "title": "Слово пацана",
   "cat": "ru",
-  "dur": 17.4
+  "dur": 17.41
  },
  {
   "id": "smeshariki-pogonia",
   "title": "Смешарики: погоня",
   "cat": "ru",
-  "dur": 23.28
+  "dur": 23.31
  },
  {
   "id": "marmok-soundpad-bass",
   "title": "Мармок BASS",
   "cat": "ru",
-  "dur": 9.72
+  "dur": 9.71
  },
  {
   "id": "uzbagoisia",
@@ -202,25 +202,25 @@ window.SOUNDS = [
   "id": "slysh-1",
   "title": "СЛЫШЬ",
   "cat": "ru",
-  "dur": 9.46
+  "dur": 9.51
  },
  {
   "id": "uberi-telefon",
   "title": "УБЕРИ ТЕЛЕФОН!",
   "cat": "ru",
-  "dur": 7.26
+  "dur": 7.31
  },
  {
   "id": "gde-moi-superkostium",
   "title": "Где мой суперкостюм?",
   "cat": "ru",
-  "dur": 25.05
+  "dur": 25.01
  },
  {
   "id": "tvoio-mnenie-mne-nenenene",
   "title": "Твоё мнение мне нененене",
   "cat": "ru",
-  "dur": 15.28
+  "dur": 15.31
  },
  {
   "id": "aaaaaaa-zhenshchina",
@@ -232,25 +232,25 @@ window.SOUNDS = [
   "id": "mama-ia-pokakal",
   "title": "Мама, я покакал",
   "cat": "ru",
-  "dur": 14.29
+  "dur": 14.31
  },
  {
   "id": "dorogoi-dnevnik",
   "title": "Дорогой дневник...",
   "cat": "ru",
-  "dur": 6.64
+  "dur": 6.61
  },
  {
   "id": "gopgopgop",
   "title": "Гоп-гоп-гоп",
   "cat": "ru",
-  "dur": 5.07
+  "dur": 5.11
  },
  {
   "id": "rzhd-pribytie-poezda",
   "title": "РЖД: прибытие поезда",
   "cat": "ru",
-  "dur": 5.85
+  "dur": 5.91
  },
  {
   "id": "u-koshechki-bolit-u-sobachki-bolit",
@@ -268,19 +268,19 @@ window.SOUNDS = [
   "id": "eto-fiasko-bratan-ak201ds",
   "title": "Это фиаско, братан",
   "cat": "ru",
-  "dur": 1.38
+  "dur": 1.36
  },
  {
   "id": "ty-kto-takoi-davai-do-svidaniia",
   "title": "Ты кто такой? Давай, до свидания!",
   "cat": "ru",
-  "dur": 11.44
+  "dur": 11.51
  },
  {
   "id": "ooo-a-vot-eto-ban",
   "title": "Ооо, а вот это бан",
   "cat": "ru",
-  "dur": 2.56
+  "dur": 2.54
  },
  {
   "id": "a-chto-tak-mozhno-bylo",
@@ -292,73 +292,73 @@ window.SOUNDS = [
   "id": "i-kakoi-durak-ego-obratno-sobral",
   "title": "И какой дурак его обратно собрал?!",
   "cat": "ru",
-  "dur": 7.68
+  "dur": 7.71
  },
  {
   "id": "khorosho-chto-vy-mne-vsio-obiasnili-akos5lw",
   "title": "Хорошо, что вы мне всё объяснили",
   "cat": "ru",
-  "dur": 4.75
+  "dur": 4.81
  },
  {
   "id": "kuda",
   "title": "КУДА?!",
   "cat": "ru",
-  "dur": 1.04
+  "dur": 1.01
  },
  {
   "id": "auf",
   "title": "Ауф",
   "cat": "ru",
-  "dur": 6.77
+  "dur": 6.81
  },
  {
   "id": "bezumno-mozhno-byt-pervym-aaakh",
   "title": "Безумно можно быть первым",
   "cat": "ru",
-  "dur": 4.68
+  "dur": 4.71
  },
  {
   "id": "ty-zachem-sel-moi-chokopai",
   "title": "Ты зачем съел мой чокопай?",
   "cat": "ru",
-  "dur": 11.23
+  "dur": 11.21
  },
  {
   "id": "zachem-ty-pivo-slomal",
   "title": "Зачем ты пиво сломал?",
   "cat": "ru",
-  "dur": 7.29
+  "dur": 7.31
  },
  {
   "id": "da-ty-che-vezhlivo",
   "title": "Да ты чё (вежливо)",
   "cat": "ru",
-  "dur": 6.27
+  "dur": 6.31
  },
  {
   "id": "ty-che-niukh-poterial",
   "title": "Ты чё, нюх потерял?",
   "cat": "ru",
-  "dur": 7.08
+  "dur": 7.11
  },
  {
   "id": "bulka-barabulka",
   "title": "Булька-барабулька",
   "cat": "ru",
-  "dur": 1.46
+  "dur": 1.44
  },
  {
   "id": "oi-oi-oi-oioioioioi-krutitsia",
   "title": "Ой-ой-ой, крутится",
   "cat": "ru",
-  "dur": 5.3
+  "dur": 5.31
  },
  {
   "id": "dps-kriak",
   "title": "ДПС: кряк",
   "cat": "ru",
-  "dur": 0.44
+  "dur": 0.4
  },
  {
   "id": "skibidi-tualet",
@@ -370,31 +370,31 @@ window.SOUNDS = [
   "id": "bankomat-akhakhakhakhakha",
   "title": "Банкомат: ахахаха",
   "cat": "ru",
-  "dur": 25.05
+  "dur": 25.01
  },
  {
   "id": "puk-v-ekho",
   "title": "Пук в эхо",
   "cat": "ru",
-  "dur": 3.24
+  "dur": 3.21
  },
  {
   "id": "melstroi-mama-ptitsa",
   "title": "Мелстрой: мама-птица",
   "cat": "ru",
-  "dur": 14.65
+  "dur": 14.71
  },
  {
   "id": "melstroi-vozmushchaetsia",
   "title": "Мелстрой возмущается",
   "cat": "ru",
-  "dur": 4.28
+  "dur": 4.31
  },
  {
   "id": "ou-shchit",
   "title": "Оу щит",
   "cat": "mat",
-  "dur": 5.02
+  "dur": 5.01
  },
  {
   "id": "blyyaaaaaaaaaaaat",
@@ -406,43 +406,43 @@ window.SOUNDS = [
   "id": "khomiak-materitsia-1",
   "title": "Хомяк матерится",
   "cat": "mat",
-  "dur": 24.97
+  "dur": 25.01
  },
  {
   "id": "simpl-materitsia-s1mple",
   "title": "Симпл матерится",
   "cat": "mat",
-  "dur": 6.84
+  "dur": 6.91
  },
  {
   "id": "saliut-eblany-batia-doma-billy-butcher-i-the-boys",
   "title": "Салют, ебланы. Батя дома",
   "cat": "mat",
-  "dur": 6.22
+  "dur": 6.21
  },
  {
   "id": "vot-takaia-vot-kh-nia-sobachka",
   "title": "Вот такая вот х**ня, собачка",
   "cat": "mat",
-  "dur": 15.8
+  "dur": 15.81
  },
  {
   "id": "ia-nasral-v-turbinu-samoleta",
   "title": "Я насрал в турбину самолёта",
   "cat": "mat",
-  "dur": 13.4
+  "dur": 13.41
  },
  {
   "id": "poshiol-v-zhopu-direktor",
   "title": "Пошёл в жопу, директор",
   "cat": "mat",
-  "dur": 2.64
+  "dur": 2.6
  },
  {
   "id": "oi-dolbaeb",
   "title": "Ой, долбаёб",
   "cat": "mat",
-  "dur": 1.59
+  "dur": 1.57
  },
  {
   "id": "aaaaaa-ty-che-akhuel-chto-li",
@@ -454,133 +454,133 @@ window.SOUNDS = [
   "id": "akhueeeeeeeeeeee",
   "title": "Ах**ееееть!",
   "cat": "mat",
-  "dur": 1.99
+  "dur": 1.95
  },
  {
   "id": "kot-ipuchii-idi-nakh-otsiuda-vatsap-bulk",
   "title": "Кот: иди нах отсюда",
   "cat": "mat",
-  "dur": 5.12
+  "dur": 5.11
  },
  {
   "id": "idi-nakh-i-otsiuda-zhivotnoe-melstroi",
   "title": "Мелстрой: иди нах отсюда",
   "cat": "mat",
-  "dur": 7.78
+  "dur": 7.81
  },
  {
   "id": "net-idi-na",
   "title": "Нет, иди на...",
   "cat": "mat",
-  "dur": 1.44
+  "dur": 1.39
  },
  {
   "id": "litit-shakhed-z-motorchikom-zpq2bjt",
   "title": "Літить шахед з моторчиком",
   "cat": "war",
-  "dur": 24.42
+  "dur": 24.41
  },
  {
   "id": "zvuk-shakheda",
   "title": "Звук шахеда",
   "cat": "war",
-  "dur": 4.08
+  "dur": 4.11
  },
  {
   "id": "vozdushnaia-trevoga-p5gicdk",
   "title": "Воздушная тревога",
   "cat": "war",
-  "dur": 14.05
+  "dur": 14.11
  },
  {
   "id": "putin-bomba-vzryv",
   "title": "Путин: бомба, взрыв",
   "cat": "war",
-  "dur": 3.6
+  "dur": 3.61
  },
  {
   "id": "zvuk-vzryva-gromko",
   "title": "Звук взрыва (громко)",
   "cat": "war",
-  "dur": 10.53
+  "dur": 10.51
  },
  {
   "id": "est-probitie",
   "title": "Есть пробитие!",
   "cat": "war",
-  "dur": 1.8
+  "dur": 1.78
  },
  {
   "id": "415-i-ia-baza-otvette",
   "title": "415-й, я база, ответьте",
   "cat": "war",
-  "dur": 14.86
+  "dur": 14.91
  },
  {
   "id": "ttsk-busifikatsiia",
   "title": "ТЦК: бусификация",
   "cat": "war",
-  "dur": 25.05
+  "dur": 25.01
  },
  {
   "id": "awp-02",
   "title": "CS:GO AWP",
   "cat": "war",
-  "dur": 4.18
+  "dur": 4.21
  },
  {
   "id": "vine-boom",
   "title": "VINE BOOM",
   "cat": "world",
-  "dur": 1.31
+  "dur": 1.26
  },
  {
   "id": "movie-1",
   "title": "BRUH",
   "cat": "world",
-  "dur": 0.86
+  "dur": 0.82
  },
  {
   "id": "faaah",
   "title": "FAAAH",
   "cat": "world",
-  "dur": 1.96
+  "dur": 1.93
  },
  {
   "id": "67-sqlv2xv",
   "title": "67",
   "cat": "world",
-  "dur": 1.99
+  "dur": 1.95
  },
  {
   "id": "michael-jackson-hee-hee",
   "title": "Майкл Джексон: hee-hee",
   "cat": "world",
-  "dur": 1.46
+  "dur": 1.43
  },
  {
   "id": "spongebob-fail",
   "title": "Губка Боб: провал",
   "cat": "world",
-  "dur": 3.42
+  "dur": 3.41
  },
  {
   "id": "spongebob-boowomp",
   "title": "Губка Боб: бу-вомп",
   "cat": "world",
-  "dur": 1.46
+  "dur": 1.44
  },
  {
   "id": "spongebob-dolphin-censor",
   "title": "Губка Боб: дельфин-цензура",
   "cat": "world",
-  "dur": 1.2
+  "dur": 1.18
  },
  {
   "id": "squidward-walk-effect",
   "title": "Сквидвард идёт",
   "cat": "world",
-  "dur": 3.55
+  "dur": 3.61
  },
  {
   "id": "anime-wow-sound-effect",
@@ -592,13 +592,13 @@ window.SOUNDS = [
   "id": "rizz-sound-effect",
   "title": "Rizz",
   "cat": "world",
-  "dur": 1.96
+  "dur": 1.94
  },
  {
   "id": "metal-pipe-clang",
   "title": "Металлическая труба",
   "cat": "world",
-  "dur": 2.82
+  "dur": 2.79
  },
  {
   "id": "fbi-open-up-dwlhiff",
@@ -610,187 +610,187 @@ window.SOUNDS = [
   "id": "emotional-damage-meme",
   "title": "Emotional damage",
   "cat": "world",
-  "dur": 3.37
+  "dur": 3.41
  },
  {
   "id": "nani-pmxf5n3",
   "title": "Omae wa mou shindeiru… NANI?!",
   "cat": "world",
-  "dur": 5.09
+  "dur": 5.11
  },
  {
   "id": "and-his-name-is-john-cena",
   "title": "AND HIS NAME IS JOHN CENA",
   "cat": "world",
-  "dur": 5.36
+  "dur": 5.41
  },
  {
   "id": "directed-by-robert-b-voi2z4t",
   "title": "Directed by Robert B. Weide",
   "cat": "world",
-  "dur": 7.05
+  "dur": 7.11
  },
  {
   "id": "untitled-1071",
   "title": "To be continued",
   "cat": "world",
-  "dur": 10.97
+  "dur": 11.01
  },
  {
   "id": "astronomia-coffin-dance",
   "title": "Танцующие гробовщики",
   "cat": "world",
-  "dur": 5.88
+  "dur": 5.91
  },
  {
   "id": "taco-bell-bong-sfx-u5kuuya",
   "title": "Taco Bell: бонг",
   "cat": "world",
-  "dur": 1.96
+  "dur": 1.91
  },
  {
   "id": "dun-dun-dun",
   "title": "Дун-дун-дуууун",
   "cat": "world",
-  "dur": 2.4
+  "dur": 2.38
  },
  {
   "id": "mission-failed-well-get-em-next-time-sound-effect-zxhixnbk",
   "title": "Mission failed",
   "cat": "world",
-  "dur": 3.37
+  "dur": 3.41
  },
  {
   "id": "obi-wan-hello-there",
   "title": "Hello there",
   "cat": "world",
-  "dur": 0.86
+  "dur": 0.82
  },
  {
   "id": "original-sheesh",
   "title": "SHEESH",
   "cat": "world",
-  "dur": 11.94
+  "dur": 11.91
  },
  {
   "id": "auuuuuuugh",
   "title": "Auuuuuugh",
   "cat": "world",
-  "dur": 9.87
+  "dur": 9.91
  },
  {
   "id": "goofy-ahh-car-horn",
   "title": "Goofy ahh гудок",
   "cat": "world",
-  "dur": 3.06
+  "dur": 3.11
  },
  {
   "id": "hehe-boi",
   "title": "Hehe boi",
   "cat": "world",
-  "dur": 1.8
+  "dur": 1.77
  },
  {
   "id": "bonk-7zpad7c",
   "title": "Bonk",
   "cat": "world",
-  "dur": 0.47
+  "dur": 0.44
  },
  {
   "id": "awkward-silence-crickets-chirping-meme",
   "title": "Неловкие сверчки",
   "cat": "world",
-  "dur": 4.26
+  "dur": 4.31
  },
  {
   "id": "ba-dum-tss-zevx10m",
   "title": "Ба-дум-тсс",
   "cat": "world",
-  "dur": 3.4
+  "dur": 3.44
  },
  {
   "id": "wilhelmscream",
   "title": "Крик Вильгельма",
   "cat": "world",
-  "dur": 1.04
+  "dur": 1.02
  },
  {
   "id": "engineer-no01-1",
   "title": "Nope",
   "cat": "world",
-  "dur": 0.42
+  "dur": 0.38
  },
  {
   "id": "why-are",
   "title": "Why are you running?",
   "cat": "world",
-  "dur": 6.66
+  "dur": 6.71
  },
  {
   "id": "titanic-flute-fail",
   "title": "Флейта из Титаника (фейл)",
   "cat": "world",
-  "dur": 17.63
+  "dur": 17.71
  },
  {
   "id": "rick-roll-b9zrdk1",
   "title": "Rickroll",
   "cat": "world",
-  "dur": 7.68
+  "dur": 7.71
  },
  {
   "id": "tuturu-1",
   "title": "Tuturu",
   "cat": "world",
-  "dur": 1.23
+  "dur": 1.21
  },
  {
   "id": "meme-okay-lets-go",
   "title": "Okay, let's go!",
   "cat": "world",
-  "dur": 7.97
+  "dur": 8.01
  },
  {
   "id": "tuco-get-out",
   "title": "Tuco: GET OUT",
   "cat": "world",
-  "dur": 1.07
+  "dur": 1.04
  },
  {
   "id": "yeet-sound-effect",
   "title": "YEET",
   "cat": "world",
-  "dur": 2.56
+  "dur": 2.54
  },
  {
   "id": "outro-song-oqu8zag",
   "title": "Outro song",
   "cat": "world",
-  "dur": 18.7
+  "dur": 18.71
  },
  {
   "id": "gigachad-theme-music",
   "title": "Gigachad",
   "cat": "world",
-  "dur": 15.12
+  "dur": 15.11
  },
  {
   "id": "mynamejeff",
   "title": "My name is Jeff",
   "cat": "world",
-  "dur": 0.81
+  "dur": 0.79
  },
  {
   "id": "meme-violin-sad-violin",
   "title": "Грустная скрипка",
   "cat": "world",
-  "dur": 4.6
+  "dur": 4.61
  },
  {
   "id": "oh-no-no-no-no-laugh",
   "title": "Oh no, no, no (смех)",
   "cat": "world",
-  "dur": 10.92
+  "dur": 10.91
  },
  {
   "id": "run-vine-sound-effect",
@@ -802,144 +802,144 @@ window.SOUNDS = [
   "id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-e-lutador",
   "title": "AAAAAAA é lutador",
   "cat": "world",
-  "dur": 6.48
+  "dur": 6.51
  },
  {
   "id": "1-000-000-000-iq",
   "title": "1 000 000 000 IQ",
   "cat": "world",
-  "dur": 19.02
+  "dur": 19.01
  },
  {
   "id": "dexter-meme",
   "title": "Dexter",
   "cat": "world",
-  "dur": 10.74
+  "dur": 10.81
  },
  {
   "id": "kids-saying-yay-sound-effect-3",
   "title": "Детское «ура!»",
   "cat": "world",
-  "dur": 8.18
+  "dur": 8.21
  },
  {
   "id": "sitcom-laugh-track-tl5dv51",
   "title": "Закадровый смех",
   "cat": "world",
-  "dur": 7.42
+  "dur": 7.41
  },
  {
   "id": "among-us-role-reveal-sound",
   "title": "Among Us: роль",
   "cat": "games",
-  "dur": 4.62
+  "dur": 4.61
  },
  {
   "id": "emergency-meeting",
   "title": "Among Us: срочное собрание",
   "cat": "games",
-  "dur": 3.6
+  "dur": 3.61
  },
  {
   "id": "roblox-death-sound-1",
   "title": "Roblox: OOF",
   "cat": "games",
-  "dur": 1.04
+  "dur": 1.01
  },
  {
   "id": "classic-hurt",
   "title": "Minecraft: урон",
   "cat": "games",
-  "dur": 0.39
+  "dur": 0.37
  },
  {
   "id": "gta-v-wasted-death-sound",
   "title": "GTA: WASTED",
   "cat": "games",
-  "dur": 7.78
+  "dur": 7.81
  },
  {
   "id": "metal-gear-solid-alert-sound-effect",
   "title": "Metal Gear: тревога",
   "cat": "games",
-  "dur": 1.99
+  "dur": 1.94
  },
  {
   "id": "mario-coin-sound",
   "title": "Марио: монетка",
   "cat": "games",
-  "dur": 2.04
+  "dur": 2.02
  },
  {
   "id": "mlg-airhorn",
   "title": "MLG Airhorn",
   "cat": "games",
-  "dur": 3.0
+  "dur": 2.97
  },
  {
   "id": "mlg-hitmarker-sound",
   "title": "MLG Hitmarker",
   "cat": "games",
-  "dur": 0.42
+  "dur": 0.38
  },
  {
   "id": "wombo-combo-mlg-sound",
   "title": "WOMBO COMBO",
   "cat": "games",
-  "dur": 21.79
+  "dur": 21.81
  },
  {
   "id": "nyan-cat-1",
   "title": "Nyan Cat",
   "cat": "games",
-  "dur": 15.73
+  "dur": 15.71
  },
  {
   "id": "erro-5kzwjll",
   "title": "Windows XP: ошибка",
   "cat": "sfx",
-  "dur": 1.02
+  "dur": 1.0
  },
  {
   "id": "windows-xp-startup",
   "title": "Windows XP: включение",
   "cat": "sfx",
-  "dur": 4.94
+  "dur": 5.01
  },
  {
   "id": "clean-windows-xp-shutdown-sound",
   "title": "Windows XP: выключение",
   "cat": "sfx",
-  "dur": 3.37
+  "dur": 3.41
  },
  {
   "id": "discord-notification",
   "title": "Discord: уведомление",
   "cat": "sfx",
-  "dur": 0.52
+  "dur": 0.48
  },
  {
   "id": "wrong-answer-sound-effect",
   "title": "Неправильный ответ",
   "cat": "sfx",
-  "dur": 1.2
+  "dur": 1.18
  },
  {
   "id": "perfect-fart",
   "title": "Пердёж",
   "cat": "sfx",
-  "dur": 0.37
+  "dur": 0.34
  },
  {
   "id": "cartoon-boing-7vrwdlc",
   "title": "Мультяшный боинг",
   "cat": "sfx",
-  "dur": 1.59
+  "dur": 1.57
  },
  {
   "id": "applepay",
   "title": "Apple Pay",
   "cat": "sfx",
-  "dur": 1.44
+  "dur": 1.42
  }
 ];

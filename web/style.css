@@ -221,6 +221,15 @@ select {
 .fab .pig { background: var(--pig); }
 .fab .stop { background: #39324d; font-size: 20px; }
 
+.warn {
+  margin: 0;
+  padding: 10px 14px;
+  background: var(--mat);
+  color: #fff;
+  font-weight: 700;
+  text-align: center;
+}
+
 .empty { text-align: center; color: var(--muted); padding: 30px; }
 
 .toast {

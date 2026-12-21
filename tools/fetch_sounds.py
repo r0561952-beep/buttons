@@ -4,7 +4,8 @@
 Usage: python3 tools/fetch_sounds.py
 
 Output:
-  web/sounds/<id>.mp3   – loudness-normalised, max MAX_SECONDS long, mono 96 kbps
+  web/sounds/<id>.ogg   – Opus, loudness-normalised, max MAX_SECONDS long, mono 32 kbps
+                          (small enough for the APK and the single HTML to stay under 7 MB)
   web/sounds.js         – window.SOUNDS = [...] manifest used by the app
 """
 import json
@@ -22,6 +23,7 @@ OUT = ROOT / "web" / "sounds"
 MANIFEST = ROOT / "web" / "sounds.js"
 SOURCE = "https://www.myinstants.com/media/sounds/"
 MAX_SECONDS = 25
+BITRATE = "32k"
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64)"}
 
 
@@ -45,7 +47,9 @@ def process(src, dst):
     subprocess.run(
         ["ffmpeg", "-v", "error", "-y", "-i", str(src), "-t", str(MAX_SECONDS),
          "-af", f"loudnorm=I=-14:TP=-1:LRA=11,{fade}",
-         "-ac", "1", "-ar", "44100", "-b:a", "96k", str(dst)],
+         "-ac", "1", "-ar", "48000", "-c:a", "libopus", "-b:a", BITRATE,
+         "-map_metadata", "-1", "-fflags", "+bitexact", "-flags:a", "+bitexact",
+         "-f", "ogg", str(dst)],
         check=True,
     )
     return round(duration(dst), 2)
@@ -59,7 +63,7 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         for cat, title, name in rows:
             sid = slug(name)
-            dst = OUT / f"{sid}.mp3"
+            dst = OUT / f"{sid}.ogg"
             try:
                 if not dst.exists():
                     raw = pathlib.Path(tmp) / "raw"

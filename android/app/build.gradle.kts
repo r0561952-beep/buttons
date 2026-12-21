@@ -50,6 +50,6 @@ android {
     }
 
     androidResources {
-        noCompress += "mp3"
+        noCompress += "ogg"
     }
 }

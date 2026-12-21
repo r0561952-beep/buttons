@@ -11,20 +11,22 @@
 - Клавиши на ПК: `R`/пробел — рандом, `P` — хрю-рандом, `S`/`Esc` — стоп.
 
 Звуки взяты с [myinstants.com](https://www.myinstants.com), выровнены по громкости
-(−14 LUFS) и обрезаны до 25 секунд.
+(−14 LUFS), обрезаны до 25 секунд и сжаты в Opus 32 кбит/с моно: так APK (~5 МБ)
+и HTML (~6,8 МБ) проходят лимит загрузки в Google Drive через коннектор (~7 МБ).
+Opus играют Android и браузеры на ПК; если браузер его не умеет, приложение предупредит.
 
 ## Версии
 
 | Что | Где | Для кого |
 | --- | --- | --- |
 | Android-приложение | `android/` → `app-release.apk` | Android 8+; играет в фоне с выключенным экраном |
-| Один HTML-файл | `tools/build_single_html.py` → `dist/memnye-knopki.html` | ПК, iPhone, всё, где есть браузер |
+| Один HTML-файл | `tools/build_single_html.py` → `dist/memnye-knopki.html` | ПК: Chrome, Edge, Firefox, Яндекс Браузер |
 | Веб-версия | `web/` | открыть `web/index.html` или любой статический хостинг |
 
 ## Сборка
 
 ```sh
-# 1. Скачать и обработать звуки по списку tools/sounds.tsv (нужен ffmpeg)
+# 1. Скачать и обработать звуки по списку tools/sounds.tsv (нужен ffmpeg с libopus)
 python3 tools/fetch_sounds.py
 
 # 2. Один HTML-файл со всеми звуками внутри
