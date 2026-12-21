@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Мемные кнопки</string>
+    <string name="channel_name">Фоновое воспроизведение</string>
+    <string name="notif_title">Мемные кнопки играют</string>
+    <string name="notif_text">Звуки продолжают играть в фоне</string>
+    <string name="notif_stop">Стоп</string>
+</resources>
